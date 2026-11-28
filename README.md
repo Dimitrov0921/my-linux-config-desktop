@@ -4,5 +4,5 @@ For NeoVim I will be using opensource template such as astrovim or so. I might m
 **Hyprland**
 **Kitty**
 **Rofi**
-**waybar:** -- there's 2 version of hyprland config one of them is minimal optimal for low-spec laptop such as thinkpad x220, other one heavily riced.
+**waybar:** -- there's 2 version of hyprland config one of them is minimal usage, optimal for low-spec laptop such as thinkpad x220, other one heavily riced.
 # Basic script for HHKB bluetooth connection swap stability
